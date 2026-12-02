@@ -2,3 +2,4 @@ node_modules
 dist
 # Thmanyah font files: license forbids redistribution — run scripts/fetch-fonts.sh
 public/fonts/*.woff2
+shots4/
